@@ -1,0 +1,177 @@
+import { Company } from '../types/company';
+
+export interface CompanyField {
+  key: keyof Company;
+  label: string;
+  section: string;
+}
+
+export const COMPANY_SECTIONS = [
+  { id: 'overview', label: 'Company Overview', icon: 'Globe' },
+  { id: 'business', label: 'Business & Market', icon: 'Briefcase' },
+  { id: 'culture', label: 'Culture & People', icon: 'Users' },
+  { id: 'learning', label: 'Learning & Growth', icon: 'GraduationCap' },
+  { id: 'compensation', label: 'Comp & Lifestyle', icon: 'Wallet' },
+  { id: 'logistics', label: 'Work & Safety', icon: 'ShieldCheck' },
+  { id: 'financials', label: 'Financials & Risk', icon: 'TrendingUp' },
+  { id: 'technology', label: 'Tech & innovation', icon: 'Cpu' },
+  { id: 'leadership', label: 'Leadership', icon: 'UserCheck' },
+  { id: 'brand', label: 'Digital Presence', icon: 'Share2' }
+];
+
+export const COMPANY_FIELDS: CompanyField[] = [
+  // SECTION 1
+  { key: 'name', label: 'Company Name', section: 'overview' },
+  { key: 'short_name', label: 'Short Name', section: 'overview' },
+  { key: 'category', label: 'Category', section: 'overview' },
+  { key: 'incorporation_year', label: 'Incorporation Year', section: 'overview' },
+  { key: 'nature_of_company', label: 'Nature of Company', section: 'overview' },
+  { key: 'headquarters_address', label: 'Headquarters', section: 'overview' },
+  { key: 'operating_countries', label: 'Countries Operative', section: 'overview' },
+  { key: 'office_count', label: 'Total Offices', section: 'overview' },
+  { key: 'office_locations', label: 'Office Locations', section: 'overview' },
+  { key: 'employee_size', label: 'Employee Size', section: 'overview' },
+  { key: 'overview_text', label: 'Company Overview', section: 'overview' },
+  { key: 'history_timeline', label: 'History & Timeline', section: 'overview' },
+  { key: 'recent_news', label: 'Recent News', section: 'overview' },
+
+  // SECTION 2
+  { key: 'pain_points_addressed', label: 'Pain Points Addressed', section: 'business' },
+  { key: 'focus_sectors', label: 'Focus Sectors', section: 'business' },
+  { key: 'offerings_description', label: 'Offerings Description', section: 'business' },
+  { key: 'top_customers', label: 'Top Customers', section: 'business' },
+  { key: 'core_value_proposition', label: 'Value Proposition', section: 'business' },
+  { key: 'unique_differentiators', label: 'Key Differentiators', section: 'business' },
+  { key: 'competitive_advantages', label: 'Competitive Advantages', section: 'business' },
+  { key: 'weaknesses_gaps', label: 'Weaknesses/Gaps', section: 'business' },
+  { key: 'key_challenges_needs', label: 'Key Challenges', section: 'business' },
+  { key: 'key_competitors', label: 'Main Competitors', section: 'business' },
+  { key: 'tam', label: 'TAM (Total Addressable Market)', section: 'business' },
+  { key: 'sam', label: 'SAM (Serviceable Market)', section: 'business' },
+  { key: 'som', label: 'SOM (Obtainable Market)', section: 'business' },
+  { key: 'market_share_percentage', label: 'Market Share (%)', section: 'business' },
+  { key: 'go_to_market_strategy', label: 'GTM Strategy', section: 'business' },
+  { key: 'strategic_priorities', label: 'Strategic Priorities', section: 'business' },
+  { key: 'future_projections', label: 'Future Projections', section: 'business' },
+
+  // SECTION 3
+  { key: 'work_culture_summary', label: 'Work Culture', section: 'culture' },
+  { key: 'hiring_velocity', label: 'Hiring Velocity', section: 'culture' },
+  { key: 'employee_turnover', label: 'Employee Turnover', section: 'culture' },
+  { key: 'avg_retention_tenure', label: 'Average Tenure', section: 'culture' },
+  { key: 'manager_quality', label: 'Manager Quality', section: 'culture' },
+  { key: 'psychological_safety', label: 'Psychological Safety', section: 'culture' },
+  { key: 'feedback_culture', label: 'Feedback Culture', section: 'culture' },
+  { key: 'diversity_metrics', label: 'Diversity Metrics', section: 'culture' },
+  { key: 'diversity_inclusion_score', label: 'D&I Score', section: 'culture' },
+  { key: 'ethical_standards', label: 'Ethical Standards', section: 'culture' },
+  { key: 'layoff_history', label: 'Layoff History', section: 'culture' },
+  { key: 'burnout_risk', label: 'Burnout Risk', section: 'culture' },
+  { key: 'mission_clarity', label: 'Mission Clarity', section: 'culture' },
+
+  // SECTION 4
+  { key: 'training_spend', label: 'Training Spend', section: 'learning' },
+  { key: 'onboarding_quality', label: 'Onboarding Quality', section: 'learning' },
+  { key: 'learning_culture', label: 'Learning Culture', section: 'learning' },
+  { key: 'exposure_quality', label: 'Exposure Quality', section: 'learning' },
+  { key: 'mentorship_availability', label: 'Mentorship Access', section: 'learning' },
+  { key: 'internal_mobility', label: 'Internal Mobility', section: 'learning' },
+  { key: 'promotion_clarity', label: 'Promotion Path Clarity', section: 'learning' },
+  { key: 'tools_access', label: 'Tools Access', section: 'learning' },
+  { key: 'role_clarity', label: 'Role Clarity', section: 'learning' },
+  { key: 'early_ownership', label: 'Early Ownership', section: 'learning' },
+  { key: 'work_impact', label: 'Work Impact', section: 'learning' },
+  { key: 'execution_thinking_balance', label: 'Execution/Thinking Balance', section: 'learning' },
+  { key: 'automation_level', label: 'Level of Automation', section: 'learning' },
+  { key: 'cross_functional_exposure', label: 'Cross-functional Exposure', section: 'learning' },
+  { key: 'exit_opportunities', label: 'Exit Opportunities', section: 'learning' },
+  { key: 'skill_relevance', label: 'Skill Relevance', section: 'learning' },
+  { key: 'network_strength', label: 'Network Strength', section: 'learning' },
+  { key: 'global_exposure', label: 'Global Exposure', section: 'learning' },
+  { key: 'external_recognition', label: 'External Recognition', section: 'learning' },
+
+  // SECTION 5
+  { key: 'fixed_vs_variable_pay', label: 'Fixed vs Variable Pay', section: 'compensation' },
+  { key: 'bonus_predictability', label: 'Bonus Predictability', section: 'compensation' },
+  { key: 'esops_incentives', label: 'ESOPs/Incentives', section: 'compensation' },
+  { key: 'family_health_insurance', label: 'Health Insurance', section: 'compensation' },
+  { key: 'relocation_support', label: 'Relocation Support', section: 'compensation' },
+  { key: 'lifestyle_benefits', label: 'Lifestyle Benefits', section: 'compensation' },
+  { key: 'leave_policy', label: 'Leave Policy', section: 'compensation' },
+  { key: 'health_support', label: 'Health Support', section: 'compensation' },
+
+  // SECTION 6
+  { key: 'remote_policy_details', label: 'Remote Policy', section: 'logistics' },
+  { key: 'typical_hours', label: 'Typical Hours', section: 'logistics' },
+  { key: 'overtime_expectations', label: 'Overtime Expectations', section: 'logistics' },
+  { key: 'weekend_work', label: 'Weekend Work', section: 'logistics' },
+  { key: 'flexibility_level', label: 'Flexibility Level', section: 'logistics' },
+  { key: 'location_centrality', label: 'Location Centrality', section: 'logistics' },
+  { key: 'public_transport_access', label: 'Public Transport Access', section: 'logistics' },
+  { key: 'cab_policy', label: 'Cab Policy', section: 'logistics' },
+  { key: 'airport_commute_time', label: 'Airport Commute Time', section: 'logistics' },
+  { key: 'office_zone_type', label: 'Office Zone Type', section: 'logistics' },
+  { key: 'area_safety', label: 'Area Safety', section: 'logistics' },
+  { key: 'safety_policies', label: 'Safety Policies', section: 'logistics' },
+  { key: 'infrastructure_safety', label: 'Infrastructure Safety', section: 'logistics' },
+  { key: 'emergency_preparedness', label: 'Emergency Preparedness', section: 'logistics' },
+
+  // SECTION 7
+  { key: 'annual_revenue', label: 'Annual Revenue', section: 'financials' },
+  { key: 'annual_profit', label: 'Annual Profit', section: 'financials' },
+  { key: 'revenue_mix', label: 'Revenue Mix', section: 'financials' },
+  { key: 'valuation', label: 'Valuation', section: 'financials' },
+  { key: 'yoy_growth_rate', label: 'YoY Growth Rate', section: 'financials' },
+  { key: 'profitability_status', label: 'Profitability Status', section: 'financials' },
+  { key: 'key_investors', label: 'Key Investors', section: 'financials' },
+  { key: 'recent_funding_rounds', label: 'Recent Funding Rounds', section: 'financials' },
+  { key: 'total_capital_raised', label: 'Total Capital Raised', section: 'financials' },
+  { key: 'burn_rate', label: 'Burn Rate', section: 'financials' },
+  { key: 'runway_months', label: 'Runway Months', section: 'financials' },
+  { key: 'burn_multiplier', label: 'Burn Multiplier', section: 'financials' },
+  { key: 'esg_ratings', label: 'ESG Ratings', section: 'financials' },
+  { key: 'regulatory_status', label: 'Regulatory Status', section: 'financials' },
+  { key: 'legal_issues', label: 'Legal Issues', section: 'financials' },
+  { key: 'supply_chain_dependencies', label: 'Supply Chain Dependencies', section: 'financials' },
+  { key: 'geopolitical_risks', label: 'Geopolitical Risks', section: 'financials' },
+  { key: 'macro_risks', label: 'Macroeconomic Risks', section: 'financials' },
+
+  // SECTION 8
+  { key: 'tech_stack', label: 'Tech Stack', section: 'technology' },
+  { key: 'technology_partners', label: 'Technology Partners', section: 'technology' },
+  { key: 'intellectual_property', label: 'IP (Patents/Trademarks)', section: 'technology' },
+  { key: 'r_and_d_investment', label: 'R&D Investment', section: 'technology' },
+  { key: 'ai_ml_adoption_level', label: 'AI/ML Adoption', section: 'technology' },
+  { key: 'cybersecurity_posture', label: 'Cybersecurity Posture', section: 'technology' },
+  { key: 'innovation_roadmap', label: 'Innovation Roadmap', section: 'technology' },
+  { key: 'product_pipeline', label: 'Product Pipeline', section: 'technology' },
+  { key: 'tech_adoption_rating', label: 'Tech Adoption Rating', section: 'technology' },
+  { key: 'partnership_ecosystem', label: 'Partnership Ecosystem', section: 'technology' },
+
+  // SECTION 9
+  { key: 'ceo_name', label: 'CEO Name', section: 'leadership' },
+  { key: 'key_leaders', label: 'Key Leadership', section: 'leadership' },
+  { key: 'board_members', label: 'Board Members', section: 'leadership' },
+  { key: 'warm_intro_pathways', label: 'Warm Intro Pathways', section: 'leadership' },
+  { key: 'decision_maker_access', label: 'Decision Maker Access', section: 'leadership' },
+  { key: 'primary_contact_email', label: 'Primary Contact Email', section: 'leadership' },
+  { key: 'primary_phone_number', label: 'Primary Phone', section: 'leadership' },
+  { key: 'contact_person_name', label: 'Contact Person', section: 'leadership' },
+  { key: 'contact_person_title', label: 'Contact Person Title', section: 'leadership' },
+  { key: 'contact_person_email', label: 'Contact Person Email', section: 'leadership' },
+  { key: 'contact_person_phone', label: 'Contact Person Phone', section: 'leadership' },
+
+  // SECTION 10
+  { key: 'website_url', label: 'Website URL', section: 'brand' },
+  { key: 'website_quality', label: 'Website Quality', section: 'brand' },
+  { key: 'website_rating', label: 'Website Rating', section: 'brand' },
+  { key: 'website_traffic_rank', label: 'Traffic Rank', section: 'brand' },
+  { key: 'social_media_followers', label: 'Social Media Followers', section: 'brand' },
+  { key: 'glassdoor_rating', label: 'Glassdoor Rating', section: 'brand' },
+  { key: 'indeed_rating', label: 'Indeed Rating', section: 'brand' },
+  { key: 'google_rating', label: 'Google Rating', section: 'brand' },
+  { key: 'customer_testimonials', label: 'Customer Testimonials', section: 'brand' },
+  { key: 'awards_recognitions', label: 'Awards & Recognition', section: 'brand' },
+  { key: 'brand_sentiment_score', label: 'Brand Sentiment Score', section: 'brand' },
+  { key: 'event_participation', label: 'Event Participation', section: 'brand' }
+];
